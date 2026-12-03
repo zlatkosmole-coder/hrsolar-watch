@@ -3,3 +3,4 @@
 2026-12-03 05:15 2026_12_GenerationForecastsForWindAndSolar_14.1.D_r3.csv UpdateTime 2026-12-03 05:12 local; tomorrow's quarters 0; rows' UpdateTime(UTC) max None
 2026-12-03 05:30 2026_12_GenerationForecastsForWindAndSolar_14.1.D_r3.csv UpdateTime 2026-12-03 05:12 local; tomorrow's quarters 0; rows' UpdateTime(UTC) max None
 2026-12-03 05:45 2026_12_GenerationForecastsForWindAndSolar_14.1.D_r3.csv UpdateTime 2026-12-03 05:42 local; tomorrow's quarters 0; rows' UpdateTime(UTC) max None
+2026-12-03 06:00 2026_12_GenerationForecastsForWindAndSolar_14.1.D_r3.csv UpdateTime 2026-12-03 05:42 local; tomorrow's quarters 0; rows' UpdateTime(UTC) max None
